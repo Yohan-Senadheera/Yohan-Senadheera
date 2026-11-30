@@ -1,7 +1,7 @@
 # Hi, I'm Yohan Senadheera
 
 **Site Reliability & DevOps Engineer** · Colombo, Sri Lanka
-Computer Engineering graduate of the University of Peradeniya · former SRE Intern at WSO2
+Computer Engineering graduate of University of Peradeniya · former SRE Intern at WSO2
 
 [![Portfolio](https://img.shields.io/badge/yohan.is--a.dev-05070c?style=flat-square&logo=googlechrome&logoColor=white)](https://yohan.is-a.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yohan-senadheera)
