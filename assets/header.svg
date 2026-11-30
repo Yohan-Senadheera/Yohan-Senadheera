@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 372" width="860" height="372" role="img" aria-labelledby="t d">
+<title id="t">Yohan Senadheera, Site Reliability and DevOps Engineer</title>
+<desc id="d">A terminal running kubectl get engineer yohan and kubectl describe engineer yohan. Role: SRE and DevOps. Location: Colombo, Sri Lanka. Status: open to roles.</desc>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:15px;fill:#c9d1d9;white-space:pre}
+.b{font-weight:700}.dim{fill:#8b949e}.g{fill:#7ee787}.c{fill:#79c0ff}.y{fill:#e3b341}.p{fill:#d2a8ff}.r{fill:#ff7b72}
+.name{font-size:27px;font-weight:700;fill:#fff;letter-spacing:.5px}
+.l{animation:in .35s ease-out backwards}
+@keyframes in{from{opacity:0;transform:translateX(-8px)}}
+.cur{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.flow{stroke-dasharray:5 7;animation:flow 1.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.pulse{animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#10203a"/></linearGradient></defs>
+<rect x=".5" y=".5" width="859" height="371" rx="12" fill="url(#bg)" stroke="#30363d"/>
+<path d="M.5 12.5a12 12 0 0 1 12-12h835a12 12 0 0 1 12 12V36H.5z" fill="#161b22"/>
+<path d="M.5 36H859.5" stroke="#30363d"/>
+<circle cx="21" cy="18.5" r="6" fill="#ff5f56"/><circle cx="41" cy="18.5" r="6" fill="#ffbd2e"/><circle cx="61" cy="18.5" r="6" fill="#27c93f"/>
+<text x="430" y="23.500" text-anchor="middle" class="dim" style="font-size:13px">yohan@colombo: ~</text>
+<text x="28" y="78" class="name">Yohan Senadheera</text>
+<text x="28" y="102" class="dim">Site Reliability &amp; DevOps Engineer</text>
+
+<g fill="none" stroke="#30507a" stroke-width="1.500">
+<path class="flow" d="M590 88H640M702 88H752"/>
+</g>
+<g>
+<rect x="528" y="66" width="62" height="44" rx="8" fill="#161b22" stroke="#30507a"/><text x="559" y="93" text-anchor="middle" class="c" style="font-size:13px">code</text>
+<rect x="640" y="66" width="62" height="44" rx="8" fill="#161b22" stroke="#30507a"/><text x="671" y="93" text-anchor="middle" class="p" style="font-size:13px">gitops</text>
+<rect x="752" y="66" width="72" height="44" rx="8" fill="#161b22" stroke="#2ea043"/><circle class="pulse" cx="767" cy="88" r="4" fill="#3fb950"/><text x="797" y="93" text-anchor="middle" class="g" style="font-size:13px">prod</text>
+</g>
+
+<g class="l" style="animation-delay:.2s"><text x="28" y="142"><tspan class="g b">$</tspan> kubectl get engineer yohan -o wide</text></g>
+<g class="l" style="animation-delay:.7s"><text x="28" y="166" class="dim">NAME</text><text x="128" y="166" class="dim">ROLE</text><text x="288" y="166" class="dim">LOCATION</text><text x="488" y="166" class="dim">STATUS</text></g>
+<g class="l" style="animation-delay:.9s"><text x="28" y="188">yohan</text><text x="128" y="188">SRE / DevOps</text><text x="288" y="188">Colombo, LK</text><text x="488" y="188" class="g b">Open to roles</text></g>
+
+<g class="l" style="animation-delay:1.500s"><text x="28" y="222"><tspan class="g b">$</tspan> kubectl describe engineer yohan</text></g>
+<g class="l" style="animation-delay:2s"><text x="28" y="246" class="c">Degree:</text><text x="148" y="246">BSc Eng (Hons) Computer Engineering, Peradeniya</text></g>
+<g class="l" style="animation-delay:2.200s"><text x="28" y="268" class="c">WSO2:</text><text x="148" y="268">SRE intern. Certificate rotation for 20+ services, in production</text></g>
+<g class="l" style="animation-delay:2.400s"><text x="28" y="290" class="c">Built:</text><text x="148" y="290">PageRewind, on-call with a flight recorder for Kubernetes</text></g>
+<g class="l" style="animation-delay:2.600s"><text x="28" y="312" class="c">Upstream:</text><text x="148" y="312">argo-workflows, kubernetes-client, openchoreo</text></g>
+<g class="l" style="animation-delay:3s"><text x="28" y="346"><tspan class="g b">$</tspan></text><rect class="cur" x="46" y="333" width="9" height="17" fill="#c9d1d9"/></g>
+</svg>
